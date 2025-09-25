@@ -1,0 +1,10 @@
+E:\gorsel_programlama_2\hafta_1\hafta_1\obj\Debug\hafta_1.csproj.AssemblyReference.cache
+E:\gorsel_programlama_2\hafta_1\hafta_1\obj\Debug\hafta_1.Form1.resources
+E:\gorsel_programlama_2\hafta_1\hafta_1\obj\Debug\hafta_1.Properties.Resources.resources
+E:\gorsel_programlama_2\hafta_1\hafta_1\obj\Debug\hafta_1.csproj.GenerateResource.cache
+E:\gorsel_programlama_2\hafta_1\hafta_1\obj\Debug\hafta_1.csproj.CoreCompileInputs.cache
+E:\gorsel_programlama_2\hafta_1\hafta_1\bin\Debug\hafta_1.exe.config
+E:\gorsel_programlama_2\hafta_1\hafta_1\bin\Debug\hafta_1.exe
+E:\gorsel_programlama_2\hafta_1\hafta_1\bin\Debug\hafta_1.pdb
+E:\gorsel_programlama_2\hafta_1\hafta_1\obj\Debug\hafta_1.exe
+E:\gorsel_programlama_2\hafta_1\hafta_1\obj\Debug\hafta_1.pdb
